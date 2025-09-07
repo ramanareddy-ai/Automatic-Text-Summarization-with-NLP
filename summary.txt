@@ -1,0 +1,5 @@
+Automatic text summarization condenses lengthy documents into concise summaries by selecting key sentences or generating abstractive paraphrases.
+Extractive summarization works by ranking sentences in the original document based on their importance.
+A common approach is TextRank, which builds a graph of sentences where edges represent similarity scores and applies a PageRank algorithm to rank nodes.
+Abstractive summarization goes further by generating new sentences using language models.
+This project focuses on extractive summarization.
